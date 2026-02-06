@@ -1,0 +1,7 @@
+{
+    "name": "three-roller-demo",
+    "version": "0.0.1",
+    "dependencies": {
+        "three-roller": "file:../dist/three-roller"
+    }
+}
