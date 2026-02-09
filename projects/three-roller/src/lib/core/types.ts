@@ -14,6 +14,10 @@ export interface Dice3D {
   type: DiceType;
   mesh: THREE.Mesh;
   body: CANNON.Body;
+
+  /** internal */
+  _stableFrames?: number;
+  _hasResult?: boolean;
 }
 
 /**
